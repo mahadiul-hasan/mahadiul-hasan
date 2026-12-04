@@ -33,5 +33,5 @@ Full-stack developer from Rangpur, Bangladesh, building production software sinc
 ## Contact
 
 - **LinkedIn:** [linkedin.com/in/mahadiul-hasan](https://www.linkedin.com/in/mahadiul-hasan)
-- **Email:** mahadiul09@gmail.com
+- **Email:** mdmahadiulhasan@gmail.com
 - **WhatsApp:** [wa.me/8801773826249](https://wa.me/8801773826249)
